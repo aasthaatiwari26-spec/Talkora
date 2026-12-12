@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pymongo
+dnspython
+python-dotenv
+google-genai
+httpx
+pydantic
